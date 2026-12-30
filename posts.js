@@ -61,6 +61,15 @@ const posts = [
     },
     {
         "type": "painting",
+        "date": "2026-12-29",
+        "title": "still living",
+        "image": "assets/web/paintings/still-living.jpg",
+        "width": 1800,
+        "height": 1795,
+        "caption": "12 x 12 inch oil on wood panel"
+    },
+    {
+        "type": "painting",
         "date": "2026-04-26",
         "title": "the pretty big apple",
         "image": "assets/web/paintings/IMG_0183.jpg",
